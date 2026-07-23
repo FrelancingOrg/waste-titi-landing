@@ -78,15 +78,9 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   flex-shrink: 0;
 }
 .nav-logo img {
-  width: 36px;
-  height: auto;
+  height: 44px;
+  width: auto;
   filter: brightness(0) invert(1);
-}
-.nav-logo span {
-  font-size: 1.15rem;
-  font-weight: 700;
-  color: var(--white);
-  letter-spacing: -0.3px;
 }
 .nav-links {
   display: flex;
