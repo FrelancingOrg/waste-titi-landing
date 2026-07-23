@@ -30,13 +30,13 @@
   --r-phone:     44px;
 }
 
-/* === PRE-ANIMATION STATES (Anime.js overrides these) === */
-.hero-badge,
-.hero-title,
-.hero-subtitle,
-.hero-ctas,
-.hero-stats,
-.phone-float { opacity: 0; }
+/* === PRE-ANIMATION STATES (only when JS is active) === */
+.js .hero-badge,
+.js .hero-title,
+.js .hero-subtitle,
+.js .hero-ctas,
+.js .hero-stats,
+.js .phone-float { opacity: 0; }
 
 /* === RESET === */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -192,7 +192,6 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   font-weight: 500;
   letter-spacing: 0.3px;
   margin-bottom: 28px;
-  opacity: 0;
 }
 .badge-dot {
   width: 6px; height: 6px;
@@ -212,7 +211,6 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   line-height: 1.15;
   letter-spacing: -1.5px;
   margin-bottom: 20px;
-  opacity: 0;
 }
 .hero-title--accent {
   background: linear-gradient(135deg, #5DFFC2 0%, #00AA6F 60%, #006184 100%);
@@ -226,14 +224,12 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   line-height: 1.7;
   max-width: 480px;
   margin-bottom: 36px;
-  opacity: 0;
 }
 .hero-ctas {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
   margin-bottom: 48px;
-  opacity: 0;
 }
 .hero-btn {
   display: inline-flex;
@@ -264,7 +260,6 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   display: flex;
   align-items: center;
   gap: 20px;
-  opacity: 0;
 }
 .stat { text-align: center; }
 .stat strong { display: block; font-size: 1.2rem; font-weight: 700; color: var(--white); }
@@ -280,7 +275,6 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 }
 .phone-float {
   position: absolute;
-  opacity: 0;
 }
 .phone-float--front {
   left: 0;
@@ -714,9 +708,9 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 /* =============================================
    REVEAL ANIMATION PREP
    ============================================= */
-.reveal { opacity: 0; transform: translateY(40px); }
-.reveal--right { opacity: 0; transform: translateX(50px); }
-.reveal--left  { opacity: 0; transform: translateX(-50px); }
+.js .reveal { opacity: 0; transform: translateY(40px); }
+.js .reveal--right { opacity: 0; transform: translateX(50px); }
+.js .reveal--left  { opacity: 0; transform: translateX(-50px); }
 
 /* =============================================
    RESPONSIVE
