@@ -3,195 +3,346 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Waste Titi — Téléchargez l'application</title>
-  <meta name="description" content="Waste Titi, l'application de gestion responsable des déchets. Téléchargez l'APK correspondant à votre profil." />
+  <title>Waste Titi — L'app camerounaise de gestion des déchets</title>
+  <meta name="description" content="Waste Titi connecte les producteurs de déchets aux collecteurs. Téléchargez l'APK selon votre profil." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-pattern" aria-hidden="true"></div>
-    <div class="hero-content">
-      <div class="logo">
-        <svg class="logo-icon" viewBox="0 0 48 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <circle cx="24" cy="22" r="22" fill="white"/>
-          <path d="M12 15L16.5 31L21.5 19.5L24 24L26.5 19.5L31.5 31L36 15" stroke="#2EC866" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M24 44C24 44 14 34 14 34Q24 48 24 58Q24 48 34 34Q34 34 24 44Z" fill="white"/>
-        </svg>
-        <span class="logo-text"><span class="logo-w">W</span>aste Titi</span>
-      </div>
-      <h1 class="hero-title">Gérez vos déchets,<br/>préservez votre ville</h1>
-      <p class="hero-subtitle">L'application camerounaise de collecte responsable des déchets. Trouvez les collecteurs près de chez vous, signalez, participez aux challenges.</p>
-      <a href="#download" class="hero-cta">Télécharger l'application</a>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <img src="assets/wastetiti-logo.png" alt="Waste Titi logo" />
+      </a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#producteurs">Producteurs</a>
+        <a href="#collecteurs">Collecteurs</a>
+        <a href="#fonctionnalites">Fonctionnalités</a>
+      </nav>
+      <a href="#download" class="nav-cta">Télécharger</a>
+      <button class="nav-toggle" aria-label="Menu" id="nav-toggle">
+        <span></span><span></span><span></span>
+      </button>
     </div>
-    <div class="hero-scroll" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M12 5v14M5 12l7 7 7-7"/>
-      </svg>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb--green"></div>
+      <div class="orb orb--teal"></div>
+      <div class="orb orb--mid"></div>
     </div>
-  </section>
 
-  <!-- DOWNLOAD -->
-  <section class="download" id="download">
-    <div class="container">
-      <div class="section-header">
-        <h2>Choisissez votre profil</h2>
-        <p>Téléchargez l'APK correspondant à votre usage et installez-le directement sur votre appareil Android.</p>
-      </div>
-
-      <div class="cards">
-
-        <div class="card card--citizen">
-          <div class="card-badge">Particulier</div>
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Application Android disponible
+        </div>
+        <h1 class="hero-title">
+          Gérez les déchets.<br/>
+          <span class="hero-title--accent">Transformez votre ville.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Waste Titi connecte les producteurs de déchets aux collecteurs. Carte, horaires, challenges, signalements — tout en un.
+        </p>
+        <div class="hero-ctas">
+          <a href="#producteurs" class="hero-btn hero-btn--primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
               <polyline points="9 22 9 12 15 12 15 22"/>
             </svg>
-          </div>
-          <h3>App Ménage</h3>
-          <p class="card-desc">Pour les habitants. Suivez les horaires de collecte, trouvez les bennes à proximité, participez aux quizz et challenges écologiques.</p>
-          <ul class="card-features">
-            <li>Carte des collecteurs</li>
-            <li>Horaires de passage</li>
-            <li>Challenges & quizz</li>
-            <li>Signalements</li>
-          </ul>
-          <a href="apk/app-menage-release.apk" class="btn btn--primary" download>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
-              <polyline points="7 10 12 15 17 10"/>
-              <line x1="12" y1="15" x2="12" y2="3"/>
-            </svg>
-            Télécharger APK
+            Je produis des déchets
           </a>
-          <span class="card-version">Android 7.0+</span>
-        </div>
-
-        <div class="card card--gic">
-          <div class="card-badge">GIC</div>
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <a href="#collecteurs" class="hero-btn hero-btn--outline">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <rect x="1" y="3" width="15" height="13" rx="1"/>
               <path d="M16 8h4l3 3v5h-7V8z"/>
               <circle cx="5.5" cy="18.5" r="2.5"/>
               <circle cx="18.5" cy="18.5" r="2.5"/>
             </svg>
-          </div>
-          <h3>App GIC</h3>
-          <p class="card-desc">Pour les Groupements d'Initiative Commune. Gérez vos tournées, optimisez vos itinéraires de collecte et suivez vos performances.</p>
-          <ul class="card-features">
-            <li>Gestion des tournées</li>
-            <li>Itinéraires optimisés</li>
-            <li>Rapports de collecte</li>
-            <li>Suivi des ménages</li>
-          </ul>
-          <a href="apk/app-gic-release.apk" class="btn btn--primary" download>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
-              <polyline points="7 10 12 15 17 10"/>
-              <line x1="12" y1="15" x2="12" y2="3"/>
-            </svg>
-            Télécharger APK
+            Je collecte des déchets
           </a>
-          <span class="card-version">Android 7.0+</span>
         </div>
-
-        <div class="card card--enterprise">
-          <div class="card-badge">Entreprise</div>
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M3 21h18M9 8h1m-1 4h1m4-4h1m-1 4h1M5 21V5a2 2 0 012-2h10a2 2 0 012 2v16"/>
-            </svg>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>2</strong>
+            <span>Applications</span>
           </div>
-          <h3>App Entreprise</h3>
-          <p class="card-desc">Pour les entreprises de collecte. Superviser vos équipes, gérer les contrats, accédez aux données analytiques de votre activité.</p>
-          <ul class="card-features">
-            <li>Gestion d'équipes</li>
-            <li>Supervision en temps réel</li>
-            <li>Tableaux de bord</li>
-            <li>Gestion des contrats</li>
-          </ul>
-          <a href="apk/app-entreprise-release.apk" class="btn btn--primary" download>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
-              <polyline points="7 10 12 15 17 10"/>
-              <line x1="12" y1="15" x2="12" y2="3"/>
-            </svg>
-            Télécharger APK
-          </a>
-          <span class="card-version">Android 7.0+</span>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <strong>Android</strong>
+            <span>7.0 minimum</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <strong>100%</strong>
+            <span>Gratuit</span>
+          </div>
         </div>
-
       </div>
 
-      <div class="install-note">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <circle cx="12" cy="12" r="10"/>
-          <line x1="12" y1="8" x2="12" y2="12"/>
-          <line x1="12" y1="16" x2="12.01" y2="16"/>
-        </svg>
-        <p>Pour installer l'APK, activez <strong>« Sources inconnues »</strong> dans les paramètres de votre appareil Android avant l'installation.</p>
+      <div class="hero-phones" aria-hidden="true">
+        <div class="phone-float phone-float--back" id="phone-back">
+          <div class="phone">
+            <div class="phone-island"></div>
+            <div class="phone-screen">
+              <img src="assets/screen-collecteurs.png" alt="Carte des collecteurs" />
+            </div>
+          </div>
+        </div>
+        <div class="phone-float phone-float--front" id="phone-front">
+          <div class="phone">
+            <div class="phone-island"></div>
+            <div class="phone-screen">
+              <img src="assets/screen-accueil.png" alt="Accueil Waste Titi" />
+            </div>
+          </div>
+        </div>
       </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
     </div>
   </section>
 
-  <!-- FEATURES -->
-  <section class="features">
-    <div class="container">
-      <div class="section-header">
-        <h2>Pourquoi Waste Titi ?</h2>
-        <p>Une solution complète pour une ville plus propre.</p>
+  <!-- ============ APPS ============ -->
+  <section class="apps" id="download">
+
+    <!-- PRODUCTEURS -->
+    <div class="app-row" id="producteurs">
+      <div class="app-row-inner">
+
+        <div class="app-info reveal">
+          <div class="app-tag app-tag--green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Ménage &amp; Entreprise
+          </div>
+          <h2 class="app-title">App Producteurs<br/>de déchets</h2>
+          <p class="app-desc">Pour les ménages et les entreprises. Localisez les collecteurs autour de vous, consultez les horaires de passage, participez aux challenges écologiques et signalez les dépotoirs sauvages.</p>
+
+          <ul class="app-features">
+            <li>
+              <span class="feat-icon feat-icon--green">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <strong>Carte en temps réel</strong>
+                <span>Collecteurs et bennes à proximité</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon feat-icon--green">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </span>
+              <div>
+                <strong>Horaires de passage</strong>
+                <span>Ne ratez plus aucune collecte</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon feat-icon--green">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </span>
+              <div>
+                <strong>Challenges &amp; quizz</strong>
+                <span>Gagnez des points, agissez pour votre ville</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon feat-icon--green">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              </span>
+              <div>
+                <strong>Signalement</strong>
+                <span>Dépotoirs illégaux, collectes manquées</span>
+              </div>
+            </li>
+          </ul>
+
+          <a href="apk/wastetiti.apk" class="dl-btn dl-btn--green" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span class="dl-btn-text">
+              <em>Télécharger l'APK</em>
+              <small>Android 7.0+</small>
+            </span>
+          </a>
+        </div>
+
+        <div class="app-mockup reveal reveal--left">
+          <div class="mockup-wrap">
+            <div class="phone phone--lg">
+              <div class="phone-island"></div>
+              <div class="phone-screen" id="prod-screen">
+                <img src="assets/screen-login-menage.png"   alt="Connexion Waste Titi" class="slide active" />
+                <img src="assets/screen-accueil.png"        alt="Accueil"              class="slide" />
+                <img src="assets/screen-collecteurs.png"    alt="Carte collecteurs"    class="slide" />
+                <img src="assets/screen-signaler.png"       alt="Signalement"          class="slide" />
+              </div>
+            </div>
+            <div class="mockup-glow mockup-glow--green"></div>
+          </div>
+          <div class="carousel-nav" id="prod-nav">
+            <button class="dot active" data-screen="prod-screen" data-index="0" title="Connexion"></button>
+            <button class="dot"        data-screen="prod-screen" data-index="1" title="Accueil"></button>
+            <button class="dot"        data-screen="prod-screen" data-index="2" title="Carte"></button>
+            <button class="dot"        data-screen="prod-screen" data-index="3" title="Signalement"></button>
+          </div>
+          <div class="carousel-label" id="prod-label">
+            <span class="cl active">Connexion</span>
+            <span class="cl">Accueil</span>
+            <span class="cl">Carte collecteurs</span>
+            <span class="cl">Signalement</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- COLLECTEURS -->
+    <div class="app-row app-row--alt" id="collecteurs">
+      <div class="app-row-inner">
+
+        <div class="app-mockup reveal">
+          <div class="mockup-wrap">
+            <div class="phone phone--lg phone--teal">
+              <div class="phone-island"></div>
+              <div class="phone-screen" id="coll-screen">
+                <img src="assets/screen-login-collecteur.png"   alt="Connexion Collecteur GIC"          class="slide active" />
+                <img src="assets/screen-login-collecteur-2.png" alt="Connexion Collecteur Municipalité" class="slide" />
+              </div>
+            </div>
+            <div class="mockup-glow mockup-glow--teal"></div>
+          </div>
+          <div class="carousel-nav" id="coll-nav">
+            <button class="dot dot--teal active" data-screen="coll-screen" data-index="0" title="GIC"></button>
+            <button class="dot dot--teal"        data-screen="coll-screen" data-index="1" title="Municipalité"></button>
+          </div>
+          <div class="carousel-label" id="coll-label">
+            <span class="cl active">GIC &amp; Compagnie</span>
+            <span class="cl">Municipalité</span>
+          </div>
+        </div>
+
+        <div class="app-info reveal reveal--right">
+          <div class="app-tag app-tag--teal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            GIC · Municipalité · Compagnie
+          </div>
+          <h2 class="app-title">App Collecteurs</h2>
+          <p class="app-desc">Pour les GIC, municipalités et compagnies de collecte. Gérez vos tournées, supervisez vos équipes et accédez aux données analytiques de votre activité.</p>
+
+          <ul class="app-features">
+            <li>
+              <span class="feat-icon feat-icon--teal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </span>
+              <div>
+                <strong>Tournées optimisées</strong>
+                <span>Itinéraires calculés automatiquement</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon feat-icon--teal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+              </span>
+              <div>
+                <strong>Gestion d'équipes</strong>
+                <span>Supervision en temps réel</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon feat-icon--teal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              </span>
+              <div>
+                <strong>Rapports &amp; analytics</strong>
+                <span>Données de collecte détaillées</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon feat-icon--teal">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </span>
+              <div>
+                <strong>Tableaux de bord</strong>
+                <span>Suivi des performances</span>
+              </div>
+            </li>
+          </ul>
+
+          <a href="apk/wastetitipro.apk" class="dl-btn dl-btn--teal" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span class="dl-btn-text">
+              <em>Télécharger l'APK</em>
+              <small>Android 7.0+</small>
+            </span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="features" id="fonctionnalites">
+    <div class="features-inner">
+      <div class="features-header reveal">
+        <span class="section-eyebrow">Pourquoi Waste Titi ?</span>
+        <h2 class="section-title">Une solution complète<br/>pour une ville plus propre</h2>
       </div>
       <div class="features-grid">
-        <div class="feature">
-          <div class="feature-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
-              <circle cx="12" cy="10" r="3"/>
-            </svg>
+        <article class="feat-card reveal">
+          <div class="feat-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
           </div>
-          <h3>Carte en temps réel</h3>
-          <p>Localisez les collecteurs et les bennes autour de vous sur une carte interactive mise à jour en continu.</p>
-        </div>
-        <div class="feature">
-          <div class="feature-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-              <line x1="16" y1="2" x2="16" y2="6"/>
-              <line x1="8" y1="2" x2="8" y2="6"/>
-              <line x1="3" y1="10" x2="21" y2="10"/>
-            </svg>
+          <h3>Carte interactive</h3>
+          <p>Localisez tous les points de collecte, bennes et collecteurs en temps réel sur une carte mise à jour en continu.</p>
+        </article>
+        <article class="feat-card reveal">
+          <div class="feat-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
           </div>
-          <h3>Horaires de collecte</h3>
-          <p>Consultez les jours et heures de passage de vos collecteurs et ne manquez plus jamais une collecte.</p>
-        </div>
-        <div class="feature">
-          <div class="feature-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-            </svg>
+          <h3>Challenges &amp; quizz</h3>
+          <p>Participez aux défis hebdomadaires, gagnez des points et contribuez à rendre votre quartier plus propre.</p>
+        </article>
+        <article class="feat-card reveal">
+          <div class="feat-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
           </div>
-          <h3>Challenges & points</h3>
-          <p>Participez aux challenges hebdomadaires, gagnez des points et contribuez à rendre votre quartier plus propre.</p>
-        </div>
+          <h3>Signalement citoyen</h3>
+          <p>Signalez les dépotoirs illégaux et les collectes manquées directement depuis votre téléphone en quelques secondes.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
+  <!-- ============ INSTALL NOTE ============ -->
+  <section class="install-note">
+    <div class="install-note-inner reveal">
+      <div class="install-note-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      </div>
+      <div>
+        <h3>Comment installer l'APK ?</h3>
+        <p>Activez <strong>« Sources inconnues »</strong> ou <strong>« Installer des apps inconnues »</strong> dans les paramètres de sécurité de votre Android avant d'installer. L'installation prend moins d'une minute.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
   <footer class="footer">
-    <div class="container">
-      <div class="footer-logo">
-        <svg class="logo-icon logo-icon--small" viewBox="0 0 48 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <circle cx="24" cy="22" r="22" fill="white"/>
-          <path d="M12 15L16.5 31L21.5 19.5L24 24L26.5 19.5L31.5 31L36 15" stroke="#2EC866" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M24 44C24 44 14 34 14 34Q24 48 24 58Q24 48 34 34Q34 34 24 44Z" fill="white"/>
-        </svg>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/wastetiti-logo.png" alt="Waste Titi" />
         <span>Waste Titi</span>
       </div>
       <p class="footer-tagline">Bientôt disponible sur Google Play</p>
@@ -199,6 +350,7 @@
     </div>
   </footer>
 
+  <script src="assets/anime.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
