@@ -756,6 +756,21 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   filter: drop-shadow(0 16px 32px rgba(0,97,132,0.25));
 }
 
+/* Collecteurs — agent terrain mascot, bottom-right */
+.mascot--collecteurs-right {
+  position: absolute;
+  bottom: 0;
+  right: calc(50% - 600px + 24px);
+  z-index: 2;
+  animation: mascot-float 4.5s ease-in-out infinite;
+  animation-delay: 1s;
+}
+.mascot--collecteurs-right img {
+  width: 200px;
+  transform: scaleX(-1);
+  filter: drop-shadow(0 16px 32px rgba(0,97,132,0.25));
+}
+
 /* Features — zen mascot, bottom-left */
 .mascot--features {
   position: absolute;
@@ -806,28 +821,31 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 
 /* Responsive */
 @media (max-width: 1280px) {
-  .mascot--hero           { right: 24px; }
-  .mascot--producteurs    { right: 24px; }
-  .mascot--collecteurs    { left: 24px; }
-  .mascot--features       { left: 24px; }
-  .mascot--features-right { right: 24px; }
-  .mascot--footer         { left: auto; right: 24px; }
+  .mascot--hero              { right: 24px; }
+  .mascot--producteurs       { right: 24px; }
+  .mascot--collecteurs       { left: 24px; }
+  .mascot--collecteurs-right { right: 24px; }
+  .mascot--features          { left: 24px; }
+  .mascot--features-right    { right: 24px; }
+  .mascot--footer            { left: auto; right: 24px; }
 }
 @media (max-width: 900px) {
-  .mascot--hero img           { width: 140px; }
-  .mascot--producteurs img    { width: 160px; }
-  .mascot--collecteurs img    { width: 140px; }
-  .mascot--features img       { width: 110px; }
-  .mascot--features-right img { width: 120px; }
-  .mascot--hero               { bottom: 80px; }
+  .mascot--hero img              { width: 140px; }
+  .mascot--producteurs img       { width: 160px; }
+  .mascot--collecteurs img       { width: 140px; }
+  .mascot--collecteurs-right img { width: 150px; }
+  .mascot--features img          { width: 110px; }
+  .mascot--features-right img    { width: 120px; }
+  .mascot--hero                  { bottom: 80px; }
 }
 @media (max-width: 600px) {
-  .mascot--hero img        { width: 110px; }
-  .mascot--producteurs     { display: none; }
-  .mascot--collecteurs     { display: none; }
-  .mascot--features img    { width: 90px; }
-  .mascot--features-right  { display: none; }
-  .mascot--footer          { display: none; }
+  .mascot--hero img          { width: 110px; }
+  .mascot--producteurs       { display: none; }
+  .mascot--collecteurs       { display: none; }
+  .mascot--collecteurs-right { display: none; }
+  .mascot--features img      { width: 90px; }
+  .mascot--features-right    { display: none; }
+  .mascot--footer            { display: none; }
 }
 
 /* =============================================
