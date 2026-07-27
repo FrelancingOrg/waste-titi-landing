@@ -119,10 +119,19 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
   });
 });
 
-/* ---- Track downloads ---- */
-document.querySelectorAll('a[download]').forEach(link => {
-  link.addEventListener('click', () => {
-    const apk = link.getAttribute('href').split('/').pop();
-    console.log('[Waste Titi] Téléchargement: ' + apk);
-  });
+/* ---- Coming Soon Modal ---- */
+function openComingSoonModal() {
+  const modal = document.getElementById('coming-soon-modal');
+  modal.hidden = false;
+  document.body.style.overflow = 'hidden';
+}
+
+function closeComingSoonModal() {
+  const modal = document.getElementById('coming-soon-modal');
+  modal.hidden = true;
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeComingSoonModal();
 });

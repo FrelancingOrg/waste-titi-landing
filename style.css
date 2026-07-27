@@ -928,3 +928,78 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   .hero-btn { padding: 13px 20px; font-size: 0.85rem; }
   .hero-ctas { flex-direction: column; align-items: center; }
 }
+
+/* ---- Coming Soon Modal ---- */
+.cs-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.cs-modal[hidden] { display: none; }
+
+.cs-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 14, 20, 0.75);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.cs-modal__box {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 20px;
+  padding: 48px 40px 40px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 24px 64px rgba(0,0,0,0.2);
+}
+
+.cs-modal__close {
+  position: absolute;
+  top: 16px; right: 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-muted);
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: color 0.2s, background 0.2s;
+}
+.cs-modal__close:hover { color: var(--text); background: rgba(0,0,0,0.06); }
+.cs-modal__close svg { width: 20px; height: 20px; }
+
+.cs-modal__icon {
+  width: 64px; height: 64px;
+  margin: 0 auto 24px;
+  background: rgba(0,170,111,0.12);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--green);
+}
+.cs-modal__icon svg { width: 32px; height: 32px; }
+
+.cs-modal__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 12px;
+}
+
+.cs-modal__text {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
