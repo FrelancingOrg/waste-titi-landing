@@ -951,14 +951,14 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 
 .cs-modal__box {
   position: relative;
-  background: var(--surface);
-  border: 1px solid rgba(255,255,255,0.08);
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.08);
   border-radius: 20px;
   padding: 48px 40px 40px;
   max-width: 400px;
   width: 100%;
   text-align: center;
-  box-shadow: 0 24px 64px rgba(0,0,0,0.5);
+  box-shadow: 0 24px 64px rgba(0,0,0,0.2);
 }
 
 .cs-modal__close {
@@ -967,7 +967,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   background: none;
   border: none;
   cursor: pointer;
-  color: var(--muted);
+  color: var(--text-muted);
   padding: 4px;
   display: flex;
   align-items: center;
@@ -975,7 +975,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   border-radius: 8px;
   transition: color 0.2s, background 0.2s;
 }
-.cs-modal__close:hover { color: var(--text); background: rgba(255,255,255,0.06); }
+.cs-modal__close:hover { color: var(--text); background: rgba(0,0,0,0.06); }
 .cs-modal__close svg { width: 20px; height: 20px; }
 
 .cs-modal__icon {
@@ -998,7 +998,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 }
 
 .cs-modal__text {
-  color: var(--muted);
+  color: var(--text-muted);
   font-size: 0.95rem;
   line-height: 1.6;
   margin: 0;
