@@ -176,13 +176,13 @@
             </li>
           </ul>
 
-          <a href="apk/wastetiti.apk" class="dl-btn dl-btn--green" download>
+          <button class="dl-btn dl-btn--green" onclick="openComingSoonModal()">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span class="dl-btn-text">
               <em>Télécharger l'APK</em>
               <small>Android 7.0+</small>
             </span>
-          </a>
+          </button>
         </div>
 
         <div class="app-mockup reveal reveal--left">
@@ -295,13 +295,13 @@
             </li>
           </ul>
 
-          <a href="apk/wastetitipro.apk" class="dl-btn dl-btn--teal" download>
+          <button class="dl-btn dl-btn--teal" onclick="openComingSoonModal()">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span class="dl-btn-text">
               <em>Télécharger l'APK</em>
               <small>Android 7.0+</small>
             </span>
-          </a>
+          </button>
         </div>
 
       </div>
@@ -373,6 +373,21 @@
       <p class="footer-copy">&copy; 2025 Waste Titi. Tous droits réservés.</p>
     </div>
   </footer>
+
+  <!-- Coming Soon Modal -->
+  <div id="coming-soon-modal" class="cs-modal" role="dialog" aria-modal="true" aria-labelledby="cs-modal-title" hidden>
+    <div class="cs-modal__backdrop" onclick="closeComingSoonModal()"></div>
+    <div class="cs-modal__box">
+      <button class="cs-modal__close" onclick="closeComingSoonModal()" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="cs-modal__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2z"/><path d="M12 6v6l4 2"/></svg>
+      </div>
+      <h2 id="cs-modal-title" class="cs-modal__title">Bientôt disponible</h2>
+      <p class="cs-modal__text">L'application est en cours de finalisation. Elle sera disponible très prochainement sur Google Play.</p>
+    </div>
+  </div>
 
   <script src="assets/anime.min.js"></script>
   <script src="script.js"></script>
